@@ -1,0 +1,7 @@
+.github/
+README.md
+LICENSE
+SECURITY.md
+node_modules/
+wrangler.jsonc
+.assetsignore
